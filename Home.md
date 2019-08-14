@@ -2,7 +2,7 @@ Welcome to the emacs-module-go-base64 wiki!
 
 
 
-following is faster and has same function...🤔
+Following is faster and has same function...🤔
 
 ```emacs-lisp
 (defun e/b64-encode (string)
